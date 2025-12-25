@@ -1,0 +1,1 @@
+#expr SaveStringToFile(MyOutputDir + '\deploy-' + MyAppVersion + '.bat' , 'tar -cf - inhdict-' + MyAppVersion + '.exe lastversions.txt | ssh -i serdalo support@51.250.115.166 "tar -xf - -C ' + MyDeployPath + ' && ln -fs ' + MyDeployPath + '/inhdict-' + MyAppVersion + '.exe ' + MyDeployPath + '/inhdict-latest.exe && echo Deploy complete"' + NewLine + "pause" + NewLine, 0, 0)
